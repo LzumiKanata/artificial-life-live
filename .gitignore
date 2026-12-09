@@ -1,0 +1,16 @@
+
+# Local secrets, personal data and generated exports
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+__pycache__/
+.DS_Store
+local-data/
+private/
+photos/
+activities/
+.webview_profile/
+tuanzhishu_data.json
+*.log
